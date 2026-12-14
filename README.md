@@ -1,26 +1,20 @@
-# Web App Klasifikasi Kelompok Kendaraan Rental (Random Forest)
+# Web App Prediksi Kategori Mobil Rental (Makeover v2)
 
-Aplikasi web interaktif berbasis **Streamlit** untuk proyek akhir UAS Pembelajaran Mesin (Machine Learning):
+Aplikasi web interaktif berbasis **Streamlit** untuk Proyek Akhir UAS Machine Learning:
 **Klasifikasi Kelompok Kendaraan Favorit Penyewa Menggunakan Algoritma Random Forest**.
 
-- **Nama:** Muhammad Salman Arrifqi
-- **NIM:** 2455301126
-- **Kelas:** 3 TI E — Teknik Informatika, Politeknik Caltex Riau
+- **Nama:** Muhammad Salman Arrifqi (2455301126 — 3 TI E)
+- **Prodi:** Teknik Informatika — Politeknik Caltex Riau
+- **Dosen Pengampu:** Assad Hidayat, S.Kom., M.Kom.
 
 ## Isi Paket
-- `app.py` — Aplikasi web Streamlit (melatih otomatis model Random Forest 300 pohon dari dataset dengan `@st.cache_resource` sehingga aman dari perbedaan versi library).
+- `app.py` — Aplikasi web Streamlit dengan tampilan modern, kartu hasil berwarna per kategori, grafik Altair, dan bahasa yang mudah dipahami.
+- `.streamlit/config.toml` — Tema warna terang bersih (Light Navy) agar tampilan selalu rapi di semua perangkat.
 - `car rental sample.csv` — Dataset acuan proposal (2.730 baris × 40 kolom).
 - `requirements.txt` — Daftar pustaka Python untuk deploy.
 
-## Cara Menjalankan di Laptop (Lokal)
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-## Cara Deploy Gratis ke Streamlit Community Cloud (Untuk Link UAS)
-1. Buat repository baru di **GitHub** (atur ke **Public**).
-2. Unggah keempat file di dalam folder ini (`app.py`, `car rental sample.csv`, `requirements.txt`, `README.md`) ke repository tersebut.
-3. Buka [share.streamlit.io](https://share.streamlit.io), login dengan akun GitHub, lalu klik **Create app** -> **Yup, I have an app**.
-4. Pilih repository kamu, pastikan **Main file path** diisi `app.py`, lalu klik **Deploy!**.
-5. Tunggu 1–2 menit hingga aplikasi online, lalu salin link URL-nya untuk dikumpulkan di Google Classroom.
+## Cara Update di GitHub (Otomatis Update di Streamlit Cloud)
+1. Ekstrak file `.zip` ini.
+2. Buka repository `Deploy_Web_ML` di GitHub, klik **Add file** -> **Upload files**.
+3. Unggah `app.py`, `requirements.txt`, `car rental sample.csv`, `README.md`, dan folder `.streamlit` ke halaman utama (*root*) repository.
+4. Klik tombol hijau **Commit changes**, tunggu ~30 detik, lalu refresh link Streamlit kamu.
